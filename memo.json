@@ -1,0 +1,386 @@
+[
+  {
+    "src": "./img/albi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/albi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/arahamed.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/arahamed.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/argy.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/argy.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/austo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/austo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/belgonio.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/belgonio.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/boshe.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/boshe.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/cabovi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/cabovi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/canalyn.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/canalyn.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/cheko.jpg",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/cheko.jpg",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/congumba.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/congumba.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/cuadric.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/cuadric.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/drabat.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/drabat.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/eku.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/eku.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/farah.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/farah.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/furio.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/furio.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/gallinho.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/gallinho.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/galoui.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/galoui.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/garru.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/garru.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/ghanu.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/ghanu.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/jorda.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/jorda.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kangustu.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kangustu.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kariq.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kariq.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kartha.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kartha.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kori.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kori.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kura.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/kura.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/leondon.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/leondon.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/mombo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/mombo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/nordo.jpg",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/nordo.jpg",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/pano.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/pano.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/persi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/persi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/qatalibaba.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/qatalibaba.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/sammy.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/sammy.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/scott.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/scott.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/scratchi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/scratchi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/sudafi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/sudafi.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/swamber.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/swamber.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/taguayo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/taguayo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/tarangol.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/tarangol.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/teutor.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/teutor.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/toto.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/toto.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/triko.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/triko.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/tukoqui.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/tukoqui.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/turky.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/turky.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/uzbo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/uzbo.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/vanderleon.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/vanderleon.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/viko.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/viko.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/wiki.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/wiki.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/yoko.png",
+    "default": "./img/cover.jpg"
+  },
+  {
+    "src": "./img/yoko.png",
+    "default": "./img/cover.jpg"
+  }
+]
